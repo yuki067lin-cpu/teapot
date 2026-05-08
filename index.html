@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-TW">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>茶壺狸 Teapot Tanuki - 霧峰日式職人食堂</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#18281a",
+                        "secondary": "#79573f",
+                        "background": "#fff8f4",
+                        "surface": "#fff8f4",
+                        "surface-container": "#f5ece5",
+                        "surface-container-low": "#fbf2eb",
+                        "surface-container-high": "#f0e7df",
+                        "surface-container-highest": "#eae1da",
+                        "on-background": "#1f1b17",
+                        "on-surface": "#1f1b17",
+                        "on-surface-variant": "#434842",
+                        "outline-variant": "#c3c8c0",
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Be Vietnam Pro"],
+                        "headline-sm": ["Noto Serif"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "body-md": ["Be Vietnam Pro"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .washi-bg {
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCji9gJp0r2NxC9GPDhvzMBmckhq6YIrWdjfsmiOKgRVfkrIuf7Q1gU-aVw3chaECPgxR-hP-h-gz_60Aa2YnnQiIoruXsfp9HWDc0b4V8OKAoVmS6BJNqYRFhhSWO5F8N5uNu2YDcqrq_DMXpjZ5XdP3BK6T3GTHtSO6U92YbR4HFDp2aj7oPDwvUbs5Uyzk73d3llt_GtpjoCgx13Nrb7sWRUn-VNCaXYkEVyvePW84sspX3XDeumPJ5-RaC7CK2MuQS3SblJrgTh');
+        }
+        .dotted-leader {
+            border-bottom: 2px dotted #c3c8c0;
+            flex-grow: 1;
+            margin: 0 8px;
+            position: relative;
+            top: -4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md washi-bg overflow-x-hidden">
+    <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-8 h-16 bg-surface-container-low/90 backdrop-blur-sm shadow-sm">
+        <div class="flex items-center gap-4">
+            <button class="material-symbols-outlined text-primary p-2 rounded-full hover:bg-surface-container-highest transition-colors">menu</button>
+            <h1 class="font-headline-md text-2xl text-primary tracking-tight" id="header-name">茶壺狸</h1>
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-primary font-bold text-sm" href="#">首頁</a>
+            <a class="text-on-surface-variant text-sm hover:text-primary transition-colors" href="#menu">美味菜單</a>
+            <a class="text-on-surface-variant text-sm hover:text-primary transition-colors" href="#location">尋找我們</a>
+            <a class="text-on-surface-variant text-sm hover:text-primary transition-colors" href="#contact">聯絡電話</a>
+        </div>
+        <button class="material-symbols-outlined text-primary p-2 rounded-full hover:bg-surface-container-highest transition-colors">shopping_basket</button>
+    </header>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="relative min-h-[85vh] flex flex-col items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img id="hero-img" alt="Restaurant Interior" class="w-full h-full object-cover opacity-60" src="assets/images/hero.png"/>
+                <div class="absolute inset-0 bg-gradient-to-b from-background/40 via-background/20 to-background"></div>
+            </div>
+            <div class="relative z-10 container mx-auto px-6 text-center flex flex-col items-center">
+                <img id="logo-img" alt="Logo" class="w-48 h-48 mb-8" src="assets/images/logo.png"/>
+                <h2 class="font-display-lg text-4xl md:text-6xl text-primary max-w-4xl mb-6" id="hero-title">茶壺狸 - 霧峰的日式職人食堂</h2>
+                <p class="font-body-lg text-lg md:text-xl text-on-surface-variant max-w-2xl mb-10" id="hero-desc">融合傳統信樂燒文化與在地溫情，為您奉上一份熱騰騰的幸福感。</p>
+                <button class="bg-primary text-white px-10 py-4 rounded-lg font-semibold hover:shadow-lg transition-all active:scale-95">查看菜單 Explore Menu</button>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="py-20 px-6 bg-surface-container-low">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8">
+                <div class="md:col-span-7 p-8 md:p-12 bg-white rounded-2xl flex flex-col justify-center border border-outline-variant/30 shadow-sm">
+                    <span class="text-secondary font-bold text-sm mb-4 tracking-widest">OUR TRADITION</span>
+                    <h3 class="font-headline-md text-3xl text-primary mb-6" id="feature-title">信樂燒守護神與在地人情味</h3>
+                    <p class="font-body-md text-on-surface-variant mb-8 leading-relaxed" id="feature-desc">
+                        在茶壺狸，我們不僅提供美食，更是在傳承一種文化。店內隨處可見的狸貓雕像，象徵著開運與繁榮。我們將日本職人的精緻態度，完美融合於霧峰在地的溫暖待客之道中。
+                    </p>
+                    <div class="flex gap-6">
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+                            <span class="font-semibold text-sm">職人手作</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+                            <span class="font-semibold text-sm">在地溫度</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-5 flex flex-col gap-4">
+                    <div class="h-64 bg-white rounded-2xl overflow-hidden shadow-sm">
+                        <img class="w-full h-full object-cover" src="assets/images/hero.png" alt="Interior"/>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="h-40 bg-white rounded-2xl overflow-hidden shadow-sm">
+                            <img class="w-full h-full object-cover" src="assets/images/food.png" alt="Food Item"/>
+                        </div>
+                        <div class="h-40 bg-white rounded-2xl overflow-hidden shadow-sm">
+                            <img class="w-full h-full object-cover" src="assets/images/preview.png" alt="Preview"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu -->
+        <section id="menu" class="py-20 px-6">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2 relative">
+                    <img id="menu-img" alt="Signature Dish" class="rounded-2xl shadow-xl relative z-10 w-full object-cover aspect-[4/3]" src="assets/images/food.png"/>
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-secondary/10 rounded-full z-0"></div>
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-primary/5 rounded-full z-0"></div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="inline-block bg-secondary/10 text-secondary px-4 py-1 rounded-full font-bold text-xs mb-6 uppercase tracking-wider">
+                        High CP Value
+                    </div>
+                    <h3 class="font-headline-md text-3xl text-primary mb-6">人氣定食：職人的味覺饗宴</h3>
+                    <p class="font-body-md text-on-surface-variant mb-10 leading-relaxed">
+                        深受亞洲大學學生與在地家庭喜愛，我們嚴選鮮味十足的挪威鯖魚與軟嫩雞腿肉，搭配霧峰在地好米與手作小菜。每一份定食都是現點現做，保留最真切的溫度。
+                    </p>
+                    <div class="space-y-6" id="menu-items">
+                        <!-- Menu items will be injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map & Contact -->
+        <section id="location" class="py-20 px-6 bg-surface-container-high">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="order-2 md:order-1 h-[400px] rounded-2xl overflow-hidden border border-outline-variant/30 shadow-sm grayscale hover:grayscale-0 transition-all duration-700">
+                    <img class="w-full h-full object-cover" src="assets/images/hero.png" alt="Location Map Placeholder"/>
+                </div>
+                <div class="order-1 md:order-2 flex flex-col justify-center">
+                    <h3 class="font-headline-md text-3xl text-primary mb-8">尋味地圖 Location</h3>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+                            <div>
+                                <p class="text-secondary text-xs font-bold uppercase tracking-widest mb-1">Address</p>
+                                <p class="font-headline-sm text-xl" id="address">台中市霧峰區中正路1111號</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary text-3xl">phone</span>
+                            <div>
+                                <p class="text-secondary text-xs font-bold uppercase tracking-widest mb-1">Reservations</p>
+                                <p class="font-headline-sm text-xl" id="phone">04-1234-5678</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary text-3xl">schedule</span>
+                            <div>
+                                <p class="text-secondary text-xs font-bold uppercase tracking-widest mb-1">Opening Hours</p>
+                                <p class="font-headline-sm text-xl" id="hours">11:00 - 14:00 | 17:00 - 21:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12 px-6 bg-surface-container-highest text-center">
+        <h4 class="font-headline-sm text-2xl text-primary mb-6">茶壺狸 Teapot Tanuki</h4>
+        <div class="flex justify-center gap-8 mb-8">
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#menu">菜單</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">關於我們</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">隱私政策</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#location">聯絡我們</a>
+        </div>
+        <p class="text-secondary text-sm opacity-80" id="copyright">© 2024 茶壺狸 Teapot Tanuki Wufeng. All rights reserved.</p>
+    </footer>
+
+    <!-- Bottom Nav Mobile -->
+    <nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-white/90 backdrop-blur-md border-t border-outline-variant/30 py-3 px-4 shadow-lg">
+        <div class="flex flex-col items-center text-primary">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+            <span class="text-[10px] font-bold">首頁</span>
+        </div>
+        <div class="flex flex-col items-center text-on-surface-variant">
+            <span class="material-symbols-outlined">reorder</span>
+            <span class="text-[10px] font-bold">菜單</span>
+        </div>
+        <div class="flex flex-col items-center text-on-surface-variant">
+            <span class="material-symbols-outlined">map</span>
+            <span class="text-[10px] font-bold">地點</span>
+        </div>
+        <div class="flex flex-col items-center text-on-surface-variant">
+            <span class="material-symbols-outlined">phone</span>
+            <span class="text-[10px] font-bold">撥號</span>
+        </div>
+    </nav>
+
+    <script src="assets/data.js"></script>
+    <script>
+        // Use data.js to populate content
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof restaurantData !== 'undefined') {
+                const data = restaurantData;
+                
+                // Update basic info
+                document.getElementById('header-name').textContent = data.name.split(' ')[0];
+                document.getElementById('hero-title').textContent = `${data.name} - ${data.tagline}`;
+                document.getElementById('hero-desc').textContent = data.description;
+                document.getElementById('feature-desc').textContent = data.history;
+                
+                // Update contact
+                document.getElementById('address').textContent = data.contact.address;
+                document.getElementById('phone').textContent = data.contact.phone;
+                document.getElementById('hours').textContent = data.contact.hours;
+                
+                // Render Menu Items
+                const menuContainer = document.getElementById('menu-items');
+                if (menuContainer) {
+                    menuContainer.innerHTML = data.menu.map(item => `
+                        <div class="flex items-center">
+                            <span class="font-headline-sm text-xl text-primary">${item.name}</span>
+                            <div class="dotted-leader"></div>
+                            <span class="font-headline-sm text-xl text-secondary">${item.price}</span>
+                        </div>
+                    `).join('');
+                }
+                
+                // Update Copyright
+                const year = new Date().getFullYear();
+                document.getElementById('copyright').textContent = `© ${year} ${data.name} Wufeng. All rights reserved.`;
+            }
+        });
+    </script>
+</body>
+</html>
